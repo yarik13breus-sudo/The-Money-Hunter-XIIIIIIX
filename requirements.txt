@@ -1,0 +1,4 @@
+aiogram==3.0.0a7
+python-dotenv
+pandas
+openpyxl
